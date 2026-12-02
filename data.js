@@ -57,3 +57,6 @@ const PROJECTS = [
   { id: "j8", company: "Marina Towers Pvt Ltd", title: "IT park MEP works, OMR", city: "Chennai", verified: true, start: "15 Jan 2027", duration: "9 months", budget: "₹900–2,000 / day",
     needs: { Electricians: 18, Plumbers: 10, Welders: 6 }, desc: "MEP for two 12-floor office blocks." },
 ];
+
+// Typical daily wage per trade (₹), used to work out the booking advance. Demo figures.
+const RATES = { Labourers: 700, Masons: 1100, "Bar Benders": 1000, "Shuttering Carpenters": 1000, Electricians: 1200, Plumbers: 1100, Welders: 1200, Painters: 900, "Tile Fitters": 1000, "Machine Operators": 1500 };
